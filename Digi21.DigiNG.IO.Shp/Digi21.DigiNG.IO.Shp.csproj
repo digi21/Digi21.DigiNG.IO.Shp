@@ -21,7 +21,7 @@
     <Copyright>Copyright 2010-2024 Digi21.net</Copyright>
     <AssemblyVersion>26.0.0.0</AssemblyVersion>
     <FileVersion>26.0.0.0</FileVersion>
-    <version>26.0.1</version>
+    <version>26.1.0</version>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <PackageIcon>IconoDigi21.png</PackageIcon>
   </PropertyGroup>
