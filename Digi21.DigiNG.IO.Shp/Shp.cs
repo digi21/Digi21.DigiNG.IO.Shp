@@ -45,6 +45,21 @@ namespace Digi21.DigiNG.IO.Shp
         IEnumerator IEnumerable.GetEnumerator() => throw null;
         public string Wkt => throw null;
         public bool Visible { get => throw null; set => throw null; }
+
+        /// <summary>
+        /// Obtiene o establece el número de decimales al que se redondean las coordenadas de cada entidad antes de
+        /// guardarla en el archivo. Si Precision vale 0, las coordenadas no se redondean. El valor predeterminado de
+        /// Precision es 0.
+        /// </summary>
+        /// <remarks>
+        /// La propiedad Precision se puede cambiar en cualquier momento después de crear el objeto Shp. El valor vigente
+        /// al llamar a <see cref="Add(Entity)">Add</see> es el que se aplica a esa entidad.
+        /// Precision no modifica el número de decimales de los campos de la tabla <c>.dbf</c>. El esquema de la tabla
+        /// definido en el DigiTab determina ese número.
+        /// </remarks>
+        /// <exception cref="ArgumentOutOfRangeException">Si el valor no está entre 0 y 12, ambos incluidos.</exception>
+        public int Precision { get => throw null; set => throw null; }
+
         public IDictionary<string, int> DatabaseTables => throw null;
         public bool CanWrite { get; }
         public bool CanRead { get; }
